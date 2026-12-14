@@ -1,5 +1,7 @@
 # DEMO Semicon PKG Design Platform
 
+> **혼자 만든 개인 작업입니다. 실제 회사와 무관합니다.**
+
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 ![React](https://img.shields.io/badge/React-19-blue)
 ![Vite](https://img.shields.io/badge/Vite-7-purple)
