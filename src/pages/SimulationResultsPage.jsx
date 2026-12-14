@@ -41,28 +41,30 @@ export default function SimulationResultsPage() {
       </div>
 
       {/* Overall Status */}
-      <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 mb-6 flex items-center gap-6">
-        <StatusIcon $status={passCount === totalTests ? 'pass' : 'warning'}>
-          {passCount === totalTests ? <HiOutlineCheckCircle size={28} /> : <HiOutlineExclamation size={28} />}
-        </StatusIcon>
-        <div>
-          <h3 className="text-lg font-bold text-navy">
-            {passCount === totalTests ? 'All Tests Passed' : `${passCount}/${totalTests} Tests Passed`}
-          </h3>
-          <p className="text-sm text-gray-400 m-0">
-            {passCount === totalTests
-              ? 'Design meets all simulation requirements'
-              : 'Some tests require attention - review warpage results'}
-          </p>
+      <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 mb-6 flex flex-col sm:flex-row sm:items-center gap-4">
+        <div className="flex items-center gap-4">
+          <StatusIcon $status={passCount === totalTests ? 'pass' : 'warning'}>
+            {passCount === totalTests ? <HiOutlineCheckCircle size={28} /> : <HiOutlineExclamation size={28} />}
+          </StatusIcon>
+          <div>
+            <h3 className="text-lg font-bold text-navy">
+              {passCount === totalTests ? 'All Tests Passed' : `${passCount}/${totalTests} Tests Passed`}
+            </h3>
+            <p className="text-sm text-gray-400 m-0">
+              {passCount === totalTests
+                ? 'Design meets all simulation requirements'
+                : 'Some tests require attention - review warpage results'}
+            </p>
+          </div>
         </div>
-        <div className="ml-auto flex gap-3">
+        <div className="sm:ml-auto flex flex-wrap gap-2">
           {[
             { label: 'Thermal', s: thermal.status },
             { label: 'Signal', s: signalIntegrity.status },
             { label: 'Stress', s: stress.status },
             { label: 'Warpage', s: warpage.status },
           ].map(t => (
-            <div key={t.label} className="text-center px-4 py-2 rounded-xl border border-gray-100">
+            <div key={t.label} className="text-center px-3 py-2 rounded-xl border border-gray-100">
               <div className={`text-xs font-bold ${t.s === 'pass' ? 'text-emerald-600' : t.s === 'warning' ? 'text-amber-600' : 'text-red-500'}`}>
                 {t.s === 'pass' ? 'PASS' : t.s === 'warning' ? 'WARN' : 'FAIL'}
               </div>
