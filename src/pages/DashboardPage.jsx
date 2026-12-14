@@ -54,7 +54,7 @@ export default function DashboardPage() {
                   <p className="text-sm text-gray-700 m-0">
                     <span className="font-semibold text-navy">{item.user}</span>
                     {' '}{item.action}{' '}
-                    <span className="font-medium text-hynix-red">{item.target}</span>
+                    <span className="font-medium text-brand-red">{item.target}</span>
                   </p>
                   <span className="text-xs text-gray-400">{item.time}</span>
                 </div>
@@ -68,7 +68,7 @@ export default function DashboardPage() {
           <h3 className="text-base font-semibold text-navy mb-4">Quick Actions</h3>
           <div className="space-y-3">
             {[
-              { icon: <HiOutlinePlusCircle size={20} />, label: 'New Design', desc: 'Create a new package design', color: 'bg-hynix-red-light text-hynix-red' },
+              { icon: <HiOutlinePlusCircle size={20} />, label: 'New Design', desc: 'Create a new package design', color: 'bg-brand-red-light text-brand-red' },
               { icon: <HiOutlinePaperAirplane size={20} />, label: 'Submit Review', desc: 'Submit design for review', color: 'bg-tech-blue-light text-tech-blue' },
               { icon: <HiOutlineChartBar size={20} />, label: 'Run Simulation', desc: 'Start a new simulation', color: 'bg-emerald-100 text-emerald-600' },
               { icon: <HiOutlineDocumentReport size={20} />, label: 'View Reports', desc: 'Access design reports', color: 'bg-purple-100 text-purple-600' },

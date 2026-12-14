@@ -9,7 +9,7 @@ import { teamMembers, activityLog, notifications } from '../data/mockData'
 import { getInitials } from '../utils/helpers'
 
 const roleColors = {
-  'Senior Designer': 'bg-hynix-red-light text-hynix-red',
+  'Senior Designer': 'bg-brand-red-light text-brand-red',
   'Lead Designer': 'bg-purple-100 text-purple-700',
   'Designer': 'bg-tech-blue-light text-tech-blue',
   'Design Reviewer': 'bg-amber-100 text-amber-700',
@@ -53,7 +53,7 @@ export default function TeamCollaborationPage() {
                 onClick={() => setRoleFilter(role)}
                 className={`px-4 py-2 rounded-full text-sm font-semibold border transition-colors ${
                   roleFilter === role
-                    ? 'bg-hynix-red text-white border-hynix-red'
+                    ? 'bg-brand-red text-white border-brand-red'
                     : 'bg-white text-gray-500 border-gray-200 hover:border-gray-300'
                 }`}
               >

@@ -13,8 +13,8 @@
   border: 1px solid #e2e8f0;
 }
 
-@mixin hynix-gradient {
-  background: linear-gradient(135deg, $hynix-red, $navy);
+@mixin brand-gradient {
+  background: linear-gradient(135deg, $brand-red, $navy);
 }
 
 @mixin responsive($breakpoint) {

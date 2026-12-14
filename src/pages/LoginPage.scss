@@ -3,7 +3,7 @@
 .login-page {
   min-height: 100vh;
   @include flex-center;
-  @include hynix-gradient;
+  @include brand-gradient;
   padding: 20px;
   position: relative;
   overflow: hidden;
@@ -37,7 +37,7 @@
     padding: 40px;
     position: relative;
     z-index: 1;
-    border-top: 4px solid $hynix-red;
+    border-top: 4px solid $brand-red;
     animation: slideUp 0.6s ease;
 
     @include responsive('small') {
@@ -53,7 +53,7 @@
       width: 56px;
       height: 56px;
       @include flex-center;
-      @include hynix-gradient;
+      @include brand-gradient;
       border-radius: $radius-md;
       color: white;
       font-weight: 800;
@@ -83,20 +83,20 @@
   }
 
   .form-control:focus {
-    border-color: $hynix-red;
-    box-shadow: 0 0 0 3px rgba($hynix-red, 0.15);
+    border-color: $brand-red;
+    box-shadow: 0 0 0 3px rgba($brand-red, 0.15);
   }
 
   .btn-login {
-    background: $hynix-red;
-    border-color: $hynix-red;
+    background: $brand-red;
+    border-color: $brand-red;
     font-weight: 600;
     padding: 10px;
     font-size: 15px;
 
     &:hover {
-      background: $hynix-red-dark;
-      border-color: $hynix-red-dark;
+      background: $brand-red-dark;
+      border-color: $brand-red-dark;
     }
   }
 }

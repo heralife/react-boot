@@ -10,13 +10,13 @@ const navItems = [
   { path: '/team', label: 'Team', icon: <HiOutlineUserGroup /> },
 ]
 
-export default function Sidebar({ collapsed, onToggle }) {
+export default function Sidebar({ collapsed, onToggle, mobileOpen, onMobileClose }) {
   return (
-    <aside className={`sidebar ${collapsed ? 'collapsed' : ''}`}>
+    <aside className={`sidebar ${collapsed ? 'collapsed' : ''} ${mobileOpen ? 'mobile-open' : ''}`}>
       <div className="sidebar__logo">
-        <div className="sidebar__logo-icon">SK</div>
+        <div className="sidebar__logo-icon">DS</div>
         <div className="sidebar__logo-text">
-          <h2>SK hynix</h2>
+          <h2>DEMO Semicon</h2>
           <span>PKG Design Platform</span>
         </div>
       </div>
@@ -28,6 +28,7 @@ export default function Sidebar({ collapsed, onToggle }) {
             to={item.path}
             end={item.path === '/'}
             className={({ isActive }) => `sidebar__nav-item ${isActive ? 'active' : ''}`}
+            onClick={onMobileClose}
           >
             {item.icon}
             <span className="sidebar__nav-label">{item.label}</span>

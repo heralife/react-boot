@@ -20,8 +20,8 @@ export default function LoginPage() {
     <div className="login-page">
       <div className="login-page__card">
         <div className="login-page__logo">
-          <div className="login-page__logo-icon">SK</div>
-          <h1>SK hynix</h1>
+          <div className="login-page__logo-icon">DS</div>
+          <h1>DEMO Semicon</h1>
           <p>PKG Design Platform</p>
         </div>
 
@@ -73,7 +73,7 @@ export default function LoginPage() {
         </Form>
 
         <div className="login-page__footer">
-          SK hynix Confidential &middot; Internal Use Only
+          개인 작업 데모 · 실제 회사와 무관합니다
         </div>
       </div>
     </div>

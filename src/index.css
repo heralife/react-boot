@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-hynix-red: #ED1C24;
-  --color-hynix-red-dark: #C41920;
-  --color-hynix-red-light: #FDE8E9;
+  --color-brand-red: #ED1C24;
+  --color-brand-red-dark: #C41920;
+  --color-brand-red-light: #FDE8E9;
   --color-navy: #1B1F3B;
   --color-navy-light: #2D325A;
   --color-tech-blue: #00A0E9;

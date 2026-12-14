@@ -5,7 +5,7 @@ const roleColors = {
   'Design Reviewer': 'bg-amber-100 text-amber-700',
   'Simulation Engineer': 'bg-tech-blue-light text-tech-blue',
   'Manager': 'bg-purple-100 text-purple-700',
-  'Senior Designer': 'bg-hynix-red-light text-hynix-red',
+  'Senior Designer': 'bg-brand-red-light text-brand-red',
   'Designer': 'bg-emerald-100 text-emerald-700',
 }
 
@@ -34,7 +34,7 @@ export default function CommentThread({ comments }) {
 
       <div className="mt-4 p-4 rounded-xl border border-gray-200 bg-white">
         <textarea
-          className="w-full border border-gray-200 rounded-lg p-3 text-sm resize-none focus:outline-none focus:border-hynix-red"
+          className="w-full border border-gray-200 rounded-lg p-3 text-sm resize-none focus:outline-none focus:border-brand-red"
           rows={3}
           placeholder="Add a comment..."
           value={newComment}
@@ -42,7 +42,7 @@ export default function CommentThread({ comments }) {
         />
         <div className="flex justify-end mt-2">
           <button
-            className="px-4 py-2 bg-hynix-red text-white rounded-lg text-sm font-semibold hover:bg-hynix-red-dark transition-colors"
+            className="px-4 py-2 bg-brand-red text-white rounded-lg text-sm font-semibold hover:bg-brand-red-dark transition-colors"
             onClick={() => { alert('Comment submitted!'); setNewComment('') }}
           >
             Post Comment

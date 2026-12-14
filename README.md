@@ -1,4 +1,4 @@
-# SK Hynix PKG Design Platform
+# DEMO Semicon PKG Design Platform
 
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 ![React](https://img.shields.io/badge/React-19-blue)
@@ -9,7 +9,7 @@
 > **⚠️ Copyright (c) 2026 heralife. All Rights Reserved.**
 > 저작권자의 명시적 허가 없이 복제, 수정, 배포를 금지합니다.
 
-SK하이닉스 반도체 패키지(PKG) 설계 관리 플랫폼
+DEMO Semicon 반도체 패키지(PKG) 설계 관리 플랫폼
 
 ---
 
@@ -73,7 +73,7 @@ npm run preview  # 빌드 결과 미리보기
 |------|----------|-------------|
 | `main.jsx` | - | **앱 진입점**. `ReactDOM.createRoot`로 렌더링. `BrowserRouter`로 라우팅 활성화. `index.css`(Tailwind)와 `global.scss`(전역 SCSS) 임포트 |
 | `App.jsx` | - | **라우팅 정의**. `<Routes>` 안에 8개 경로 설정. `/login`은 독립 렌더링, 나머지는 `<MainLayout>` 안에서 `<Outlet>` 기반 렌더링 |
-| `index.css` | Tailwind | **Tailwind CSS 엔트리**. `@import "tailwindcss"` 선언 후 `@theme` 블록에서 SK Hynix 커스텀 색상 변수(`--color-hynix-red`, `--color-navy` 등)와 폰트 정의 |
+| `index.css` | Tailwind | **Tailwind CSS 엔트리**. `@import "tailwindcss"` 선언 후 `@theme` 블록에서 DEMO Semicon 커스텀 색상 변수(`--color-brand-red`, `--color-navy` 등)와 폰트 정의 |
 
 ---
 
@@ -81,12 +81,12 @@ npm run preview  # 빌드 결과 미리보기
 
 | File | CSS Tech | Description |
 |------|----------|-------------|
-| `_variables.scss` | SCSS | **SCSS 변수 정의**. SK Hynix 브랜드 색상(`$hynix-red: #ED1C24`, `$navy: #1B1F3B` 등), 사이드바 크기(`$sidebar-width: 260px`), 그림자, 폰트, 보더 라디우스 변수 |
-| `_mixins.scss` | SCSS | **SCSS 믹스인 정의**. `@use 'variables'`로 변수를 불러온 뒤, `flex-center`(가운데 정렬), `card-base`(카드 스타일), `hynix-gradient`(그래디언트), `responsive`(반응형 미디어쿼리), `text-ellipsis`(말줄임) 믹스인 제공 |
+| `_variables.scss` | SCSS | **SCSS 변수 정의**. DEMO Semicon 브랜드 색상(`$brand-red: #ED1C24`, `$navy: #1B1F3B` 등), 사이드바 크기(`$sidebar-width: 260px`), 그림자, 폰트, 보더 라디우스 변수 |
+| `_mixins.scss` | SCSS | **SCSS 믹스인 정의**. `@use 'variables'`로 변수를 불러온 뒤, `flex-center`(가운데 정렬), `card-base`(카드 스타일), `brand-gradient`(그래디언트), `responsive`(반응형 미디어쿼리), `text-ellipsis`(말줄임) 믹스인 제공 |
 | `_theme.scss` | SCSS | **SCSS 통합 모듈**. `@forward 'variables'`와 `@forward 'mixins'`를 통해 다른 SCSS 파일에서 `@use 'theme' as *` 한 줄로 변수+믹스인을 동시에 사용할 수 있게 하는 진입점 |
-| `_bootstrap-custom.scss` | SCSS | **Bootstrap 테마 오버라이드**. Bootstrap의 `$primary`, `$secondary` 등 색상 변수를 SK Hynix 색상으로 재정의한 뒤 `bootstrap/scss/bootstrap` 임포트. `@use` 충돌 방지를 위해 인라인 값 사용 |
+| `_bootstrap-custom.scss` | SCSS | **Bootstrap 테마 오버라이드**. Bootstrap의 `$primary`, `$secondary` 등 색상 변수를 DEMO Semicon 색상으로 재정의한 뒤 `bootstrap/scss/bootstrap` 임포트. `@use` 충돌 방지를 위해 인라인 값 사용 |
 | `global.scss` | SCSS | **전역 스타일**. `@use 'theme'`과 `@use 'bootstrap-custom'`으로 전체 스타일 시스템 로드. `body` 기본 폰트/배경, 스크롤바 커스터마이징, `box-sizing` 리셋 |
-| `SharedStyles.js` | Styled Components | **공유 Styled Components**. 재사용 가능한 CSS 애니메이션(`fadeInUp`, `fadeIn`, `slideInLeft`, `pulseRed`, `spin`) keyframes와 공통 스타일 컴포넌트(`PageTitle`, `StyledCard`, `StatusDot`, `FlexRow`, `HynixGradientText`) 정의 |
+| `SharedStyles.js` | Styled Components | **공유 Styled Components**. 재사용 가능한 CSS 애니메이션(`fadeInUp`, `fadeIn`, `slideInLeft`, `pulseRed`, `spin`) keyframes와 공통 스타일 컴포넌트(`PageTitle`, `StyledCard`, `StatusDot`, `FlexRow`, `BrandGradientText`) 정의 |
 
 ---
 
@@ -117,7 +117,7 @@ npm run preview  # 빌드 결과 미리보기
 
 | File | Library | Description |
 |------|---------|-------------|
-| `ProgressLineChart.jsx` | Recharts | **월별 진행 라인차트**. `completed`(완료)와 `submitted`(제출) 두 개의 라인으로 설계 진행 현황 시각화. SK Hynix Red와 Tech Blue 색상 사용 |
+| `ProgressLineChart.jsx` | Recharts | **월별 진행 라인차트**. `completed`(완료)와 `submitted`(제출) 두 개의 라인으로 설계 진행 현황 시각화. DEMO Semicon Red와 Tech Blue 색상 사용 |
 | `PackageTypePieChart.jsx` | Recharts | **패키지 타입 파이차트**. 도넛형(innerRadius=60) 파이차트로 패키지 타입별 비율 표시. `RECHARTS_COLORS` 상수의 8가지 색상을 순환 사용 |
 | `ThermalHeatmap.jsx` | Recharts | **열 분포 바차트**. 측정 포인트별 온도를 바차트로 표시. `threshold` prop 기준으로 초과 시 빨강, 80% 이상 시 노랑, 이하 시 파랑 색상. `ReferenceLine`으로 임계값 표시 |
 | `StressBarChart.jsx` | Recharts | **응력 분석 수평 바차트**. `layout="vertical"` 수평 바차트로 위치별 응력(MPa)을 한계값과 비교 표시. 한계의 80% 초과 시 경고(노랑), 이하 시 안전(초록) |
@@ -140,7 +140,7 @@ npm run preview  # 빌드 결과 미리보기
 
 | File | CSS Tech | Route | Description |
 |------|----------|-------|-------------|
-| `LoginPage.jsx` | React-Bootstrap | `/login` | **로그인 페이지**. 사번/비밀번호 입력 폼. SK Hynix 로고와 브랜딩. 레이아웃 없이 독립 렌더링 |
+| `LoginPage.jsx` | React-Bootstrap | `/login` | **로그인 페이지**. 사번/비밀번호 입력 폼. DEMO Semicon 로고와 브랜딩. 레이아웃 없이 독립 렌더링 |
 | `LoginPage.scss` | SCSS | - | LoginPage 전용 SCSS. 로그인 카드, 배경 그래디언트, 입력 필드 스타일 |
 | `DashboardPage.jsx` | Tailwind | `/` | **대시보드**. KPI 카드 4개(총 설계, 진행 중, 승인, 시뮬레이션), 월별 진행 라인차트, 패키지 타입 파이차트, 최근 활동 타임라인, 빠른 실행 버튼 |
 | `PackageDesignListPage.jsx` | React-Bootstrap | `/designs` | **설계 목록**. 검색(이름/ID), 패키지 타입 필터, 상태 필터(AnimatedSelect), 데이터 테이블(ID, 이름, 타입, 상태 뱃지, 설계자, 수정일), 페이지네이션(8건/페이지), View/Edit/Submit/Delete 액션, 삭제 확인 모달 |
@@ -164,7 +164,7 @@ npm run preview  # 빌드 결과 미리보기
 
 | File | Description |
 |------|-------------|
-| `constants.js` | **상수 정의**. `COLORS`(SK Hynix 브랜드 색상 객체), `PACKAGE_TYPES`(8종: BGA, QFP, SOP, CSP, WLP 등), `DESIGN_STATUSES`(4종: draft/review/approved/rejected + 라벨/색상/배경), `RECHARTS_COLORS`(차트용 8색), `NAV_ITEMS`(네비게이션 메뉴 5개) |
+| `constants.js` | **상수 정의**. `COLORS`(DEMO Semicon 브랜드 색상 객체), `PACKAGE_TYPES`(8종: BGA, QFP, SOP, CSP, WLP 등), `DESIGN_STATUSES`(4종: draft/review/approved/rejected + 라벨/색상/배경), `RECHARTS_COLORS`(차트용 8색), `NAV_ITEMS`(네비게이션 메뉴 5개) |
 | `helpers.js` | **유틸 함수**. `formatDate`(영문 날짜 포맷: "Jan 15, 2026"), `formatDateKr`(한글 날짜 포맷: "2026년 1월 15일"), `getStatusConfig`(상태별 라벨/색상 반환), `truncateText`(말줄임 처리), `getInitials`(이름에서 이니셜 추출: "Kim J.H." → "KJ") |
 
 ---

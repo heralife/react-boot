@@ -123,7 +123,7 @@
 
       &--on-track { background: linear-gradient(90deg, $tech-blue, lighten($tech-blue, 15%)); }
       &--at-risk { background: linear-gradient(90deg, #F59E0B, #FCD34D); }
-      &--delayed { background: linear-gradient(90deg, $hynix-red, lighten($hynix-red, 15%)); }
+      &--delayed { background: linear-gradient(90deg, $brand-red, lighten($brand-red, 15%)); }
     }
   }
 

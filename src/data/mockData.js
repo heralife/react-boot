@@ -138,18 +138,18 @@ export const projects = [
 ]
 
 export const teamMembers = [
-  { id: 'EMP-001', name: 'Kim J.H.', nameKr: '김준혁', role: 'Senior Designer', department: 'PKG Design Team 1', projects: 3, email: 'jh.kim@skhynix.com' },
-  { id: 'EMP-002', name: 'Park S.Y.', nameKr: '박서연', role: 'Lead Designer', department: 'PKG Design Team 1', projects: 2, email: 'sy.park@skhynix.com' },
-  { id: 'EMP-003', name: 'Lee M.K.', nameKr: '이민경', role: 'Designer', department: 'PKG Design Team 2', projects: 2, email: 'mk.lee@skhynix.com' },
-  { id: 'EMP-004', name: 'Choi H.W.', nameKr: '최현우', role: 'Senior Designer', department: 'PKG Design Team 1', projects: 2, email: 'hw.choi@skhynix.com' },
-  { id: 'EMP-005', name: 'Jung Y.J.', nameKr: '정유진', role: 'Design Reviewer', department: 'Quality Assurance', projects: 4, email: 'yj.jung@skhynix.com' },
-  { id: 'EMP-006', name: 'Yoon D.H.', nameKr: '윤동현', role: 'Designer', department: 'PKG Design Team 2', projects: 1, email: 'dh.yoon@skhynix.com' },
-  { id: 'EMP-007', name: 'Shin E.J.', nameKr: '신은지', role: 'Simulation Engineer', department: 'Simulation Team', projects: 3, email: 'ej.shin@skhynix.com' },
-  { id: 'EMP-008', name: 'Han S.M.', nameKr: '한성민', role: 'Lead Designer', department: 'Advanced PKG Team', projects: 2, email: 'sm.han@skhynix.com' },
-  { id: 'EMP-009', name: 'Kang T.Y.', nameKr: '강태영', role: 'Manager', department: 'PKG Design Team 1', projects: 5, email: 'ty.kang@skhynix.com' },
-  { id: 'EMP-010', name: 'Oh J.S.', nameKr: '오지수', role: 'Director', department: 'PKG Design Division', projects: 8, email: 'js.oh@skhynix.com' },
-  { id: 'EMP-011', name: 'Seo H.A.', nameKr: '서하은', role: 'Designer', department: 'PKG Design Team 2', projects: 2, email: 'ha.seo@skhynix.com' },
-  { id: 'EMP-012', name: 'Lim W.J.', nameKr: '임우진', role: 'Simulation Engineer', department: 'Simulation Team', projects: 3, email: 'wj.lim@skhynix.com' },
+  { id: 'EMP-001', name: 'Kim J.H.', nameKr: '김준혁', role: 'Senior Designer', department: 'PKG Design Team 1', projects: 3, email: 'jh.kim@example.com' },
+  { id: 'EMP-002', name: 'Park S.Y.', nameKr: '박서연', role: 'Lead Designer', department: 'PKG Design Team 1', projects: 2, email: 'sy.park@example.com' },
+  { id: 'EMP-003', name: 'Lee M.K.', nameKr: '이민경', role: 'Designer', department: 'PKG Design Team 2', projects: 2, email: 'mk.lee@example.com' },
+  { id: 'EMP-004', name: 'Choi H.W.', nameKr: '최현우', role: 'Senior Designer', department: 'PKG Design Team 1', projects: 2, email: 'hw.choi@example.com' },
+  { id: 'EMP-005', name: 'Jung Y.J.', nameKr: '정유진', role: 'Design Reviewer', department: 'Quality Assurance', projects: 4, email: 'yj.jung@example.com' },
+  { id: 'EMP-006', name: 'Yoon D.H.', nameKr: '윤동현', role: 'Designer', department: 'PKG Design Team 2', projects: 1, email: 'dh.yoon@example.com' },
+  { id: 'EMP-007', name: 'Shin E.J.', nameKr: '신은지', role: 'Simulation Engineer', department: 'Simulation Team', projects: 3, email: 'ej.shin@example.com' },
+  { id: 'EMP-008', name: 'Han S.M.', nameKr: '한성민', role: 'Lead Designer', department: 'Advanced PKG Team', projects: 2, email: 'sm.han@example.com' },
+  { id: 'EMP-009', name: 'Kang T.Y.', nameKr: '강태영', role: 'Manager', department: 'PKG Design Team 1', projects: 5, email: 'ty.kang@example.com' },
+  { id: 'EMP-010', name: 'Oh J.S.', nameKr: '오지수', role: 'Director', department: 'PKG Design Division', projects: 8, email: 'js.oh@example.com' },
+  { id: 'EMP-011', name: 'Seo H.A.', nameKr: '서하은', role: 'Designer', department: 'PKG Design Team 2', projects: 2, email: 'ha.seo@example.com' },
+  { id: 'EMP-012', name: 'Lim W.J.', nameKr: '임우진', role: 'Simulation Engineer', department: 'Simulation Team', projects: 3, email: 'wj.lim@example.com' },
 ]
 
 export const simulationResults = {

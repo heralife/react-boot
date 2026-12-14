@@ -25,7 +25,7 @@ export const spin = keyframes`
   to { transform: rotate(360deg); }
 `
 
-export const HynixGradientText = styled.span`
+export const BrandGradientText = styled.span`
   background: linear-gradient(135deg, #ED1C24, #1B1F3B);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

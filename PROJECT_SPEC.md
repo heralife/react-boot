@@ -1,11 +1,11 @@
-# SK Hynix PKG Design Platform - Project Specification
+# DEMO Semicon PKG Design Platform - Project Specification
 
 ## 1. Project Overview
 
-SK하이닉스 반도체 패키지(PKG) 설계 관리 플랫폼입니다.
+DEMO Semicon 반도체 패키지(PKG) 설계 관리 플랫폼입니다.
 HBM3E, DDR5 FBGA, NAND TSV 등 반도체 패키지 설계의 생성, 검토, 승인, 시뮬레이션, 프로젝트 관리, 팀 협업을 통합 관리합니다.
 
-- **프로젝트명**: SK Hynix PKG Design Platform
+- **프로젝트명**: DEMO Semicon PKG Design Platform
 - **프레임워크**: React 19 + Vite 7
 - **개발 서버**: `npm run dev` → http://localhost:5173
 
@@ -28,11 +28,11 @@ HBM3E, DDR5 FBGA, NAND TSV 등 반도체 패키지 설계의 생성, 검토, 승
 
 ---
 
-## 3. SK Hynix Branding
+## 3. DEMO Semicon Branding
 
 | Color | Hex | Usage |
 |-------|-----|-------|
-| SK Hynix Red | `#ED1C24` | Primary, 액센트, 활성 상태 |
+| DEMO Semicon Red | `#ED1C24` | Primary, 액센트, 활성 상태 |
 | Dark Navy | `#1B1F3B` | 사이드바, 헤더 텍스트 |
 | Navy Light | `#2A2F4F` | 툴팁, 호버 배경 |
 | Tech Blue | `#00A0E9` | 보조 액센트, 링크 |
@@ -123,7 +123,7 @@ REACT-BOOT/
 
 ### 6.1 LoginPage
 - **CSS**: React-Bootstrap + SCSS
-- **기능**: 사번/비밀번호 입력, SK Hynix 브랜딩, 로그인 폼 유효성 검사
+- **기능**: 사번/비밀번호 입력, DEMO Semicon 브랜딩, 로그인 폼 유효성 검사
 
 ### 6.2 DashboardPage
 - **CSS**: Tailwind CSS
