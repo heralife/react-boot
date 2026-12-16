@@ -38,7 +38,7 @@ export default function TeamCollaborationPage() {
 
   return (
     <div>
-      <div className="mb-6">
+      <div className="mb-[16px]">
         <h1 className="text-2xl font-bold text-navy">Team & Collaboration</h1>
         <p className="text-sm text-gray-400 mt-1">{teamMembers.length} team members across departments</p>
       </div>
@@ -62,7 +62,7 @@ export default function TeamCollaborationPage() {
             ))}
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-[16px]">
             {filteredMembers.map((member, i) => (
               <div key={member.id} className="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 hover:shadow-md transition-all hover:-translate-y-0.5">
                 <div className="flex flex-col items-center text-center">

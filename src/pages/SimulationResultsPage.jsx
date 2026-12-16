@@ -33,7 +33,7 @@ export default function SimulationResultsPage() {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-6">
+      <div className="flex items-center justify-between mb-[16px]">
         <div>
           <h1 className="text-2xl font-bold text-navy">Simulation Results</h1>
           <p className="text-sm text-gray-400 mt-1">PKG-2026-001 &middot; HBM3E Base Die Package</p>
@@ -41,7 +41,7 @@ export default function SimulationResultsPage() {
       </div>
 
       {/* Overall Status */}
-      <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 mb-6 flex flex-col sm:flex-row sm:items-center gap-4">
+      <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 mb-[16px] flex flex-col sm:flex-row sm:items-center gap-4">
         <div className="flex items-center gap-4">
           <StatusIcon $status={passCount === totalTests ? 'pass' : 'warning'}>
             {passCount === totalTests ? <HiOutlineCheckCircle size={28} /> : <HiOutlineExclamation size={28} />}
@@ -75,7 +75,7 @@ export default function SimulationResultsPage() {
       </div>
 
       {/* Results Grid */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-[16px]">
         {/* Thermal */}
         <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
           <div className="flex items-center justify-between mb-4">

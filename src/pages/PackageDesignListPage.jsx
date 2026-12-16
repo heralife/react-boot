@@ -40,7 +40,7 @@ export default function PackageDesignListPage() {
 
   return (
     <div>
-      <div className="d-flex justify-content-between align-items-center mb-4">
+      <div className="d-flex justify-content-between align-items-center mb-3">
         <div>
           <h1 className="h4 fw-bold mb-1" style={{ color: '#1B1F3B' }}>Package Designs</h1>
           <p className="text-muted mb-0" style={{ fontSize: 14 }}>{filtered.length} designs found</p>
@@ -51,7 +51,7 @@ export default function PackageDesignListPage() {
       </div>
 
       {/* Filters */}
-      <div className="bg-white rounded-3 p-3 mb-4 border" style={{ boxShadow: '0 1px 3px rgba(0,0,0,0.06)' }}>
+      <div className="bg-white rounded-3 p-3 mb-3 border" style={{ boxShadow: '0 1px 3px rgba(0,0,0,0.06)' }}>
         <div className="row g-3">
           <div className="col-md-4">
             <InputGroup>

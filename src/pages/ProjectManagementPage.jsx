@@ -24,7 +24,7 @@ export default function ProjectManagementPage() {
 
   return (
     <PageContainer>
-      <div className="d-flex justify-content-between align-items-center mb-4">
+      <div className="d-flex justify-content-between align-items-center mb-3">
         <div>
           <h1 className="h4 fw-bold mb-1" style={{ color: '#1B1F3B' }}>Project Management</h1>
           <p className="text-muted mb-0" style={{ fontSize: 14 }}>{projects.length} active projects</p>
@@ -35,7 +35,7 @@ export default function ProjectManagementPage() {
       </div>
 
       {/* Project Cards */}
-      <div className="d-flex gap-3 mb-4 overflow-auto pb-2">
+      <div className="d-flex gap-3 mb-3 overflow-auto pb-2">
         {projects.map(project => (
           <div
             key={project.id}
@@ -72,7 +72,7 @@ export default function ProjectManagementPage() {
       {selectedProject && (
         <>
           <SectionTitle>Timeline - {selectedProject.name}</SectionTitle>
-          <div className="gantt-container mb-4">
+          <div className="gantt-container mb-3">
             <div className="gantt-header">
               <div className="gantt-header__label">Task</div>
               {months.map(m => (
