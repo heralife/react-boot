@@ -241,6 +241,13 @@ export const kpiData = {
   reviewChange: -12.5,
   passRateChange: 2.1,
   teamChange: 3.7,
+  // 최근 6개월 추이 (데모 값)
+  trends: {
+    activeProjects: [8, 9, 9, 10, 11, 12],
+    pendingReviews: [9, 8, 9, 7, 6, 5],
+    passRate: [89.5, 90.8, 90.2, 91.9, 92.3, 94.2],
+    teamSize: [24, 25, 25, 26, 27, 28],
+  },
 }
 
 export const chartData = {
